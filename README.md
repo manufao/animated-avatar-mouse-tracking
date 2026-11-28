@@ -78,7 +78,7 @@ The page itself is written in French, for its French-speaking visitors.
 
 ## 🚀 Getting started
 
-Requirements: Node.js 22.12 or later, and [pnpm](https://pnpm.io/).
+Requirements: Node.js 22.22.2 or later on the 22 line, 24.15 or later on the 24 line (or 26 and above), and [pnpm](https://pnpm.io/).
 
 ```bash
 pnpm install
