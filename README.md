@@ -155,7 +155,6 @@ Each release is listed in the [changelog](CHANGELOG.md). To publish one:
 
 - **Git hooks** (Husky): Gitleaks and lint-staged before each commit, commitlint on the message, and before each push the types, lint, dependency rules, tests and Python checks. Direct pushes to `main` are refused.
 - **GitHub CI**: format, lint, dependencies, types, tests with coverage and build, Ruff and pytest for the Python tools, then Gitleaks, `pnpm audit`, Semgrep and OWASP ZAP.
-- **Known advisory, no production impact**: `minimatch` < 11.0.1 ([GHSA-g3hv-75wg-m249](https://github.com/advisories/GHSA-g3hv-75wg-m249)), moderate. It only comes with the dev tooling: ESLint 10.14 and `eslint-plugin-import-x` 4.17 (both the latest releases) still ask for `minimatch` 10, and the import-x plugin breaks with `minimatch` 11. The flaw needs `optimizationLevel` 2 or more and an attacker-controlled glob; ESLint keeps the default level and only reads the globs of this repository's own config. Nothing from these packages ships to the site. To be removed once both packages accept `minimatch` 11.
 
 ## 📜 License
 
