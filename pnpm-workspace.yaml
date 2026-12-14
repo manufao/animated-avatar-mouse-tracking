@@ -1,0 +1,6 @@
+# Supply chain: wait 7 days before installing a new release (like the
+# Dependabot cooldown), refuse a release whose publishing trust drops, and
+# refuse transitive dependencies from git or tarball URLs.
+minimumReleaseAge: 10080
+trustPolicy: no-downgrade
+blockExoticSubdeps: true
