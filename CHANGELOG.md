@@ -4,6 +4,21 @@ All notable changes to this project are documented here.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and the project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.3.0] - 2026-12-30
+
+### Added
+
+- A "Qui suis-je ?" link in the footer, next to LinkedIn and GitHub. It opens `/qui-suis-je/`, a separate site ([toonhub-react-vite](https://github.com/manufao/toonhub-react-vite)) that must be uploaded to that folder of the hosting.
+
+### Changed
+
+- The Node.js versions needed to build the site are now 22.24.0 or later on the 22 line, 24.24.0 or later on the 24 line, or 26.15.0 and above.
+
+### Security
+
+- New dependency releases wait 7 days before they can be installed, and two other supply-chain protections are on.
+- The development tools no longer rely on the older `cross-spawn` and `minimatch` versions. They never reached the site.
+
 ## [1.2.1] - 2026-11-28
 
 ### Changed
@@ -58,6 +73,7 @@ First public release, live on [emmanuelmaravilha.com](https://emmanuelmaravilha.
 - Strict security headers: a Content Security Policy that only allows the site's own files, no framing, no sniffing, no sensor access.
 - Every visit lands on `https://emmanuelmaravilha.com/`: `http://` and `www` redirect there permanently.
 
+[1.3.0]: https://github.com/manufao/animated-avatar-mouse-tracking/releases/tag/v1.3.0
 [1.2.1]: https://github.com/manufao/animated-avatar-mouse-tracking/releases/tag/v1.2.1
 [1.2.0]: https://github.com/manufao/animated-avatar-mouse-tracking/releases/tag/v1.2.0
 [1.1.0]: https://github.com/manufao/animated-avatar-mouse-tracking/releases/tag/v1.1.0
